@@ -1,0 +1,120 @@
+<div align="center">
+
+# ✈️ AeroFare
+
+### Predict fares. Travel smarter.
+
+[![Python](https://img.shields.io/badge/Python-3.11-123B65?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-1.68-2563EB?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.9.1-0D9488?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Linear%20Regression-1E40AF?style=for-the-badge)](https://github.com/Ayusshh020/AeroFare)
+
+An interactive domestic flight ticket fare estimator built with **Scikit-Learn**, **Plotly**, and **Streamlit**.
+
+</div>
+
+---
+
+## Overview
+
+**AeroFare** estimates domestic Indian flight ticket fares based on **airline**, **number of stops**, **departure time slot**, and **days remaining before departure**, while visualizing how prices increase across a 60-day booking window.
+
+Built for **Case Study No. 63 (Supervised Learning: Regression)**, the project combines reproducible synthetic data generation, exploratory analysis, a leak-free Scikit-Learn `Pipeline`, and a responsive travel-tech web interface.
+
+---
+
+## Key Features
+
+- **Instant Fare Estimation:** Predicts ticket prices in INR for any combination of airline (`IndiGo`, `Air India`, `SpiceJet`), stops (`0–2`), time slot (`Morning`, `Afternoon`, `Evening`, `Night`), and lead time (`1–60` days).
+- **Synchronized Booking Controls:** Editable numeric input (`1–60`) paired with a live-synchronized slider for effortless booking horizon exploration.
+- **Interactive 60-Day Fare Curve:** Dynamic Plotly area-line chart displaying predicted fares from Day 1 to Day 60 with Day 1, Selected Day, and Day 60 callouts.
+- **Booking Window Comparison:** Side-by-side cards comparing 1-day last-minute, selected-day, and 60-day advance fares with exact rupee differences.
+
+---
+
+## Tech Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Language** | Python `3.11.15` |
+| **Data & Numerics** | NumPy `2.4.6`, Pandas `3.1.2` |
+| **Visualization** | Plotly `7.2.0`, Matplotlib `3.11.2`, Seaborn `0.13.2` |
+| **Machine Learning** | Scikit-Learn `1.9.1`, Joblib `1.6.0` |
+| **Frontend & Notebook** | Streamlit `1.68.0`, Jupyter `1.1.1` |
+
+---
+
+## ML Pipeline & Model Evaluation
+
+- **Dataset:** `800` synthetic flight ticket records (`seed = 42`), split **80:20** (`640` training / `160` unseen test rows).
+- **Pipeline Architecture:** `ColumnTransformer` applying `OneHotEncoder(handle_unknown="ignore")` to `airline` and `time_slot` and `"passthrough"` to `stops` and `days_before_departure`, chained directly into `LinearRegression`.
+- **Verification:** Reloaded `flight_fare_model.pkl` produces identical predictions; all `2,160` valid input combinations return finite positive fares.
+
+| Model | MAE (INR) | MSE (INR²) | RMSE (INR) | R² Score |
+| :--- | ---: | ---: | ---: | ---: |
+| **Linear Regression Pipeline** | **₹374.79** | **221,357.86** | **₹470.49** | **0.8945** |
+| DummyRegressor (Mean Baseline) | ₹1,171.41 | 2,116,582.55 | ₹1,454.85 | -0.0086 |
+
+- **Learned Intercept:** `₹8,665.80` | **`days_before_departure` Slope:** `-₹61.24 / day` | **`stops` Slope:** `-₹677.50 / stop`
+
+---
+
+## App Screenshots
+
+### IndiGo Estimate
+![IndiGo Fare Estimate](Screenshots/Screenshot%202026-12-15%20at%201.15.29%E2%80%AFAM.png)
+
+### Air India Estimate
+![Air India Fare Estimate](Screenshots/Screenshot%202026-12-15%20at%201.15.45%E2%80%AFAM.png)
+
+### SpiceJet Estimate
+![SpiceJet Fare Estimate](Screenshots/Screenshot%202026-12-15%20at%201.16.02%E2%80%AFAM.png)
+
+---
+
+## Installation & Local Run
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/Ayusshh020/AeroFare.git
+cd AeroFare
+
+# 2. Create and activate a virtual environment
+python3.11 -m venv .venv
+source .venv/bin/activate
+
+# 3. Install dependencies
+pip install -r requirements.txt
+
+# 4. Launch the Streamlit app
+streamlit run app.py
+```
+
+To re-execute the training notebook:
+```bash
+jupyter nbconvert --to notebook --execute --inplace flight_fare_estimator.ipynb
+```
+
+---
+
+## Project Structure
+
+```text
+AeroFare/
+├── app.py                        # AeroFare Streamlit web application
+├── flight_fare_estimator.ipynb   # Data generation, EDA, Pipeline training & evaluation
+├── flight_fare_model.pkl         # Serialized Scikit-Learn Pipeline (Joblib)
+├── flight_tickets.csv            # 800 synthetic domestic ticket records (seed = 42)
+├── model_metrics.json            # Saved test evaluation metrics & coefficients
+├── requirements.txt              # Tested Python dependencies
+├── .gitignore                    # Excludes .venv/, caches, and OS metadata
+├── .streamlit/
+│   └── config.toml               # Streamlit theme configuration
+└── Screenshots/                  # Application screenshots
+```
+
+---
+
+## Disclaimer
+
+> **Educational Use Only:** Fare estimates are generated by a Machine Learning model trained on **synthetic data** (`seed = 42`) and do not represent live airline prices or real booking availability.

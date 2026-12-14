@@ -1,0 +1,801 @@
+airline,stops,time_slot,days_before_departure,fare
+SpiceJet,1,Night,37,5444
+Air India,0,Morning,36,8132
+SpiceJet,1,Evening,14,6465
+Air India,1,Evening,48,6639
+IndiGo,0,Morning,42,5970
+SpiceJet,0,Morning,46,4822
+SpiceJet,1,Night,29,5157
+SpiceJet,0,Morning,54,5846
+IndiGo,0,Afternoon,24,7137
+Air India,2,Afternoon,49,4605
+IndiGo,0,Morning,13,7923
+SpiceJet,0,Evening,15,7909
+Air India,2,Evening,32,6702
+SpiceJet,1,Afternoon,34,4674
+Air India,0,Evening,45,6446
+IndiGo,1,Morning,18,6948
+Air India,1,Morning,53,6405
+IndiGo,0,Evening,20,7142
+SpiceJet,1,Night,33,4770
+Air India,0,Morning,56,6652
+SpiceJet,0,Morning,33,6673
+IndiGo,1,Afternoon,41,5436
+SpiceJet,0,Evening,55,5108
+SpiceJet,1,Morning,59,3522
+SpiceJet,1,Afternoon,30,4810
+IndiGo,0,Evening,26,7802
+Air India,1,Afternoon,12,7226
+IndiGo,0,Morning,33,6480
+IndiGo,1,Morning,56,4069
+Air India,0,Afternoon,30,7957
+Air India,1,Afternoon,21,7253
+SpiceJet,1,Night,7,6614
+IndiGo,0,Evening,24,7950
+IndiGo,1,Evening,15,7576
+Air India,1,Night,59,4381
+IndiGo,1,Afternoon,32,5385
+IndiGo,1,Afternoon,9,6764
+Air India,2,Night,5,8473
+IndiGo,0,Morning,52,6152
+Air India,0,Evening,56,6470
+Air India,0,Evening,46,7398
+SpiceJet,1,Morning,8,6743
+Air India,0,Afternoon,6,9593
+IndiGo,0,Morning,12,7769
+SpiceJet,0,Morning,46,5916
+SpiceJet,1,Afternoon,46,4787
+IndiGo,0,Morning,51,6118
+IndiGo,1,Evening,6,8216
+Air India,0,Night,10,7974
+IndiGo,2,Evening,55,4564
+IndiGo,0,Morning,56,5416
+IndiGo,0,Morning,44,6056
+SpiceJet,1,Morning,7,8055
+Air India,2,Morning,5,8257
+Air India,0,Night,4,8332
+SpiceJet,0,Afternoon,42,4971
+Air India,1,Morning,51,6512
+Air India,1,Evening,38,7139
+IndiGo,0,Afternoon,16,7397
+IndiGo,0,Morning,46,6051
+Air India,1,Morning,4,9335
+Air India,1,Evening,50,5923
+Air India,1,Evening,54,5914
+SpiceJet,1,Morning,44,5487
+Air India,0,Night,53,5957
+Air India,2,Night,36,4542
+Air India,1,Evening,29,6857
+IndiGo,1,Morning,20,6819
+IndiGo,0,Morning,56,6521
+Air India,0,Night,42,5150
+IndiGo,1,Afternoon,12,6820
+IndiGo,0,Evening,58,5136
+SpiceJet,2,Evening,4,7055
+IndiGo,0,Morning,36,6489
+IndiGo,1,Evening,12,7335
+IndiGo,1,Night,40,4361
+IndiGo,0,Evening,25,7433
+Air India,0,Afternoon,27,7015
+Air India,1,Night,41,4666
+SpiceJet,1,Afternoon,46,4649
+Air India,0,Evening,23,8703
+IndiGo,1,Evening,60,5355
+SpiceJet,2,Evening,30,4576
+IndiGo,0,Morning,10,8413
+IndiGo,0,Morning,1,9882
+IndiGo,0,Morning,13,7508
+Air India,0,Afternoon,42,6524
+Air India,0,Afternoon,33,6907
+IndiGo,0,Evening,21,8541
+Air India,1,Afternoon,29,7341
+IndiGo,0,Evening,51,5335
+Air India,2,Night,35,6260
+Air India,0,Morning,4,9370
+IndiGo,0,Evening,3,9845
+IndiGo,1,Evening,29,6933
+Air India,1,Afternoon,25,6152
+IndiGo,0,Morning,52,6122
+IndiGo,0,Evening,35,6862
+IndiGo,0,Night,46,5341
+SpiceJet,0,Evening,36,6474
+SpiceJet,0,Night,21,6431
+Air India,0,Night,40,6203
+IndiGo,0,Afternoon,38,5834
+SpiceJet,0,Evening,44,6498
+SpiceJet,2,Afternoon,12,5865
+Air India,1,Night,39,5817
+Air India,0,Morning,18,8124
+IndiGo,0,Afternoon,48,4927
+IndiGo,0,Night,48,4706
+SpiceJet,0,Morning,38,5767
+Air India,1,Evening,57,6272
+IndiGo,1,Afternoon,33,5882
+IndiGo,2,Night,2,6832
+Air India,2,Night,37,5651
+IndiGo,2,Afternoon,47,4784
+SpiceJet,2,Evening,7,7061
+SpiceJet,0,Afternoon,7,7050
+Air India,0,Evening,17,9465
+Air India,0,Evening,51,6904
+Air India,1,Evening,32,7174
+Air India,0,Morning,59,6186
+Air India,1,Morning,53,5460
+IndiGo,1,Evening,34,5508
+IndiGo,0,Evening,41,6922
+IndiGo,0,Afternoon,20,6491
+Air India,0,Morning,6,10990
+IndiGo,0,Afternoon,24,6114
+IndiGo,1,Night,36,4210
+IndiGo,1,Morning,11,7670
+Air India,1,Afternoon,14,8059
+IndiGo,0,Night,1,8488
+SpiceJet,0,Morning,45,5998
+Air India,0,Evening,54,5904
+IndiGo,1,Morning,50,4907
+Air India,1,Night,23,5776
+IndiGo,0,Evening,36,5954
+SpiceJet,2,Night,58,2703
+Air India,0,Morning,36,6387
+SpiceJet,1,Afternoon,18,5108
+IndiGo,0,Evening,21,7399
+Air India,0,Morning,44,6673
+Air India,1,Morning,27,7363
+SpiceJet,0,Morning,51,5580
+Air India,0,Night,52,6014
+Air India,0,Evening,3,10536
+IndiGo,0,Evening,44,7020
+IndiGo,1,Evening,23,6790
+Air India,1,Afternoon,32,6409
+Air India,1,Afternoon,16,7423
+IndiGo,0,Afternoon,23,6759
+SpiceJet,0,Evening,20,7027
+SpiceJet,0,Morning,4,8350
+IndiGo,0,Night,47,4634
+Air India,0,Evening,9,9572
+IndiGo,2,Afternoon,23,5296
+Air India,1,Evening,12,8018
+IndiGo,1,Morning,10,7201
+Air India,0,Night,23,6460
+Air India,0,Night,56,5863
+SpiceJet,0,Night,57,4082
+IndiGo,0,Afternoon,23,6277
+SpiceJet,0,Morning,31,6803
+IndiGo,0,Morning,60,5231
+IndiGo,0,Morning,15,7174
+Air India,2,Morning,57,5585
+IndiGo,0,Morning,7,8337
+SpiceJet,2,Night,14,4778
+SpiceJet,0,Morning,21,6977
+IndiGo,1,Morning,3,8973
+SpiceJet,0,Evening,49,5740
+IndiGo,0,Evening,52,5510
+Air India,0,Evening,24,8546
+IndiGo,0,Evening,51,5901
+SpiceJet,2,Night,47,4083
+IndiGo,0,Evening,49,6229
+IndiGo,1,Afternoon,49,3557
+Air India,0,Evening,35,7885
+SpiceJet,0,Afternoon,7,8378
+SpiceJet,0,Afternoon,56,5299
+Air India,0,Afternoon,37,7643
+SpiceJet,2,Morning,55,3401
+SpiceJet,1,Evening,58,4984
+Air India,1,Morning,12,7790
+IndiGo,0,Morning,25,7338
+SpiceJet,0,Morning,12,6976
+Air India,2,Evening,4,8350
+IndiGo,0,Afternoon,58,4622
+IndiGo,0,Evening,56,6324
+Air India,0,Night,56,5777
+IndiGo,1,Morning,54,5172
+SpiceJet,1,Evening,39,4818
+IndiGo,1,Afternoon,32,5314
+IndiGo,1,Morning,60,4392
+SpiceJet,0,Evening,34,6880
+IndiGo,2,Night,39,4631
+IndiGo,0,Morning,13,8510
+Air India,1,Evening,45,6111
+SpiceJet,0,Morning,50,4167
+IndiGo,2,Evening,41,4420
+IndiGo,0,Evening,30,7848
+SpiceJet,0,Evening,12,7594
+SpiceJet,0,Evening,3,8514
+Air India,0,Morning,38,8153
+IndiGo,0,Evening,41,7225
+IndiGo,1,Evening,47,5588
+IndiGo,0,Evening,58,5656
+IndiGo,2,Morning,30,5552
+Air India,0,Afternoon,50,6241
+IndiGo,1,Afternoon,43,5689
+Air India,0,Morning,17,8712
+Air India,1,Morning,51,6332
+Air India,1,Afternoon,4,8971
+IndiGo,0,Evening,36,6302
+SpiceJet,2,Morning,57,4157
+Air India,0,Evening,40,7325
+Air India,0,Afternoon,57,4587
+IndiGo,1,Evening,4,7438
+IndiGo,1,Afternoon,32,4975
+SpiceJet,0,Afternoon,47,5232
+IndiGo,0,Evening,39,6770
+IndiGo,1,Night,53,4076
+Air India,1,Afternoon,28,7406
+Air India,2,Afternoon,41,4609
+SpiceJet,0,Evening,26,6863
+IndiGo,1,Evening,53,5433
+SpiceJet,0,Morning,8,7624
+IndiGo,2,Afternoon,16,5791
+Air India,0,Afternoon,6,8103
+Air India,1,Night,43,5947
+IndiGo,0,Afternoon,14,6947
+IndiGo,1,Afternoon,20,7092
+IndiGo,1,Night,51,4068
+SpiceJet,0,Afternoon,22,6742
+Air India,2,Morning,9,7794
+SpiceJet,0,Morning,2,8842
+SpiceJet,1,Morning,14,6394
+Air India,0,Morning,55,6598
+SpiceJet,0,Afternoon,33,5816
+IndiGo,0,Evening,60,5324
+IndiGo,0,Evening,13,8143
+SpiceJet,0,Morning,22,6606
+SpiceJet,1,Evening,10,8323
+IndiGo,1,Morning,24,6492
+Air India,1,Night,34,6455
+Air India,0,Morning,49,6736
+SpiceJet,0,Evening,23,7166
+Air India,0,Afternoon,47,5642
+IndiGo,1,Evening,38,5800
+IndiGo,1,Afternoon,18,6344
+Air India,0,Evening,55,7502
+Air India,1,Morning,27,7279
+SpiceJet,0,Night,10,7333
+Air India,0,Afternoon,58,6054
+IndiGo,0,Evening,55,6722
+IndiGo,0,Evening,3,9346
+Air India,1,Night,55,5838
+SpiceJet,2,Morning,57,3562
+IndiGo,0,Morning,50,5614
+IndiGo,0,Morning,16,7197
+Air India,1,Morning,38,7734
+IndiGo,2,Evening,33,6057
+SpiceJet,1,Night,38,4054
+IndiGo,0,Night,37,6114
+IndiGo,1,Afternoon,39,5446
+SpiceJet,0,Evening,31,7558
+IndiGo,2,Night,42,3176
+IndiGo,0,Night,32,5636
+IndiGo,1,Morning,1,8585
+IndiGo,0,Afternoon,3,7577
+IndiGo,0,Evening,58,6306
+IndiGo,1,Afternoon,55,4211
+IndiGo,1,Afternoon,36,5619
+IndiGo,0,Night,11,8208
+Air India,2,Night,47,4307
+Air India,1,Night,9,7118
+IndiGo,0,Evening,23,7598
+IndiGo,0,Morning,20,7991
+Air India,0,Afternoon,1,9435
+SpiceJet,1,Afternoon,49,3827
+SpiceJet,0,Evening,31,7122
+IndiGo,0,Afternoon,19,7111
+IndiGo,2,Evening,31,4783
+IndiGo,2,Afternoon,1,6969
+IndiGo,1,Evening,27,7293
+Air India,2,Afternoon,32,5857
+IndiGo,1,Afternoon,21,5691
+IndiGo,1,Morning,50,5150
+IndiGo,1,Morning,15,7106
+Air India,0,Night,9,8423
+IndiGo,0,Afternoon,32,5562
+SpiceJet,0,Morning,54,4885
+IndiGo,1,Evening,23,6922
+SpiceJet,0,Evening,3,8827
+IndiGo,0,Morning,59,5823
+SpiceJet,1,Afternoon,27,4632
+SpiceJet,0,Morning,11,7846
+SpiceJet,0,Evening,37,6838
+SpiceJet,1,Morning,20,6501
+SpiceJet,1,Morning,57,4461
+Air India,0,Morning,18,8397
+SpiceJet,0,Evening,34,6062
+IndiGo,0,Morning,33,6779
+Air India,1,Evening,15,8704
+Air India,1,Morning,30,6959
+SpiceJet,0,Evening,7,7867
+Air India,1,Afternoon,39,5679
+IndiGo,0,Afternoon,46,5621
+Air India,0,Morning,58,6217
+IndiGo,2,Evening,20,6600
+IndiGo,0,Night,18,6794
+Air India,0,Morning,33,8040
+IndiGo,0,Morning,42,7052
+IndiGo,1,Night,60,4128
+IndiGo,2,Afternoon,2,6908
+IndiGo,2,Morning,15,6066
+IndiGo,0,Morning,16,7741
+IndiGo,0,Evening,16,7761
+Air India,1,Evening,28,6773
+IndiGo,0,Evening,53,5825
+SpiceJet,1,Night,2,6779
+SpiceJet,1,Afternoon,49,3808
+Air India,0,Afternoon,38,6563
+IndiGo,1,Afternoon,37,5780
+Air India,0,Afternoon,41,6664
+SpiceJet,0,Morning,7,9281
+Air India,1,Morning,45,6355
+SpiceJet,0,Afternoon,15,6560
+Air India,1,Evening,31,7166
+Air India,1,Morning,41,6591
+IndiGo,2,Afternoon,37,4823
+Air India,2,Evening,20,8164
+IndiGo,0,Evening,24,7079
+Air India,0,Evening,29,8430
+SpiceJet,1,Evening,3,8224
+IndiGo,2,Evening,44,4368
+Air India,0,Morning,6,9891
+IndiGo,0,Afternoon,28,7028
+Air India,0,Evening,40,7055
+IndiGo,0,Morning,5,8854
+SpiceJet,1,Morning,60,3422
+IndiGo,0,Morning,23,6737
+SpiceJet,1,Afternoon,1,8160
+SpiceJet,1,Afternoon,40,4343
+Air India,1,Morning,34,6281
+SpiceJet,0,Evening,39,6326
+SpiceJet,0,Night,46,4324
+SpiceJet,1,Morning,29,5541
+IndiGo,1,Night,50,4487
+Air India,0,Morning,23,7584
+IndiGo,1,Night,33,4529
+Air India,0,Night,10,8043
+IndiGo,1,Morning,38,6280
+Air India,0,Evening,16,9372
+Air India,0,Night,42,5750
+Air India,0,Night,49,6180
+Air India,0,Night,52,5209
+SpiceJet,0,Evening,56,6269
+SpiceJet,0,Morning,8,7434
+Air India,0,Evening,9,10007
+Air India,1,Evening,56,5628
+SpiceJet,0,Evening,23,8008
+IndiGo,1,Afternoon,2,8240
+IndiGo,1,Evening,18,6605
+IndiGo,0,Morning,51,5683
+Air India,0,Evening,22,8773
+IndiGo,1,Morning,5,8614
+SpiceJet,1,Evening,44,5188
+Air India,0,Evening,12,9108
+IndiGo,1,Afternoon,22,6363
+SpiceJet,0,Afternoon,1,8471
+SpiceJet,0,Afternoon,37,4843
+IndiGo,1,Night,27,4882
+IndiGo,0,Evening,53,6150
+IndiGo,1,Afternoon,21,6641
+IndiGo,0,Morning,13,8779
+IndiGo,1,Morning,10,7893
+SpiceJet,0,Afternoon,13,6991
+Air India,0,Night,28,7129
+IndiGo,0,Evening,6,8601
+Air India,0,Morning,25,7956
+Air India,1,Night,52,4440
+SpiceJet,0,Afternoon,47,4377
+SpiceJet,0,Night,39,5076
+Air India,0,Morning,54,6678
+IndiGo,0,Evening,47,6657
+SpiceJet,1,Night,40,4379
+Air India,0,Morning,52,6802
+SpiceJet,2,Evening,8,7095
+IndiGo,0,Night,50,4861
+SpiceJet,1,Morning,18,6591
+Air India,0,Morning,44,6723
+IndiGo,0,Evening,55,6118
+Air India,1,Afternoon,30,6686
+Air India,2,Morning,6,7850
+IndiGo,1,Afternoon,23,5966
+Air India,0,Evening,25,7931
+SpiceJet,0,Morning,57,4892
+IndiGo,1,Afternoon,57,3705
+Air India,0,Evening,35,8321
+Air India,1,Afternoon,58,5508
+IndiGo,1,Evening,27,6830
+SpiceJet,1,Afternoon,25,6277
+SpiceJet,1,Night,51,3493
+IndiGo,1,Evening,41,7323
+SpiceJet,0,Morning,32,6254
+SpiceJet,0,Night,28,5592
+IndiGo,1,Afternoon,43,4730
+SpiceJet,0,Morning,46,5854
+IndiGo,0,Morning,30,7367
+SpiceJet,0,Evening,2,9002
+Air India,1,Morning,7,9497
+Air India,1,Morning,9,8534
+IndiGo,1,Morning,28,6449
+SpiceJet,0,Afternoon,37,5028
+IndiGo,0,Afternoon,49,5581
+IndiGo,0,Afternoon,14,7210
+IndiGo,0,Morning,48,5786
+SpiceJet,1,Morning,40,4844
+IndiGo,1,Evening,4,9742
+SpiceJet,0,Afternoon,22,6122
+Air India,0,Evening,19,7880
+IndiGo,0,Morning,54,5454
+IndiGo,1,Morning,56,4918
+IndiGo,1,Morning,50,5494
+Air India,0,Afternoon,32,7280
+SpiceJet,1,Afternoon,30,5390
+IndiGo,0,Evening,19,7470
+SpiceJet,0,Afternoon,47,5140
+IndiGo,2,Afternoon,6,6301
+SpiceJet,0,Evening,17,7112
+SpiceJet,0,Morning,9,7429
+SpiceJet,1,Afternoon,30,4495
+Air India,0,Afternoon,18,8304
+SpiceJet,1,Afternoon,12,6517
+IndiGo,0,Morning,23,7810
+IndiGo,0,Evening,52,6104
+IndiGo,0,Night,34,6036
+Air India,0,Morning,50,5936
+Air India,0,Evening,55,7155
+Air India,0,Evening,55,6826
+SpiceJet,1,Morning,22,6450
+IndiGo,0,Evening,53,6220
+Air India,0,Evening,55,6267
+IndiGo,0,Night,58,3778
+IndiGo,0,Night,22,5957
+Air India,0,Morning,14,8996
+SpiceJet,1,Afternoon,36,5095
+Air India,0,Afternoon,56,5186
+IndiGo,1,Morning,55,4520
+Air India,2,Afternoon,35,5166
+IndiGo,0,Night,9,7098
+SpiceJet,0,Morning,26,6022
+Air India,0,Afternoon,43,5788
+IndiGo,1,Evening,34,5819
+IndiGo,0,Afternoon,21,6849
+IndiGo,1,Afternoon,21,5490
+SpiceJet,1,Night,4,6604
+Air India,1,Afternoon,18,7551
+SpiceJet,0,Morning,41,5293
+Air India,2,Morning,15,7200
+Air India,0,Night,60,5692
+IndiGo,0,Morning,5,8658
+SpiceJet,0,Afternoon,36,5238
+IndiGo,2,Morning,30,6174
+Air India,1,Afternoon,50,5235
+Air India,1,Night,54,5269
+Air India,0,Afternoon,33,7169
+SpiceJet,2,Night,38,3450
+IndiGo,0,Morning,42,6599
+Air India,0,Afternoon,32,7167
+IndiGo,2,Night,12,6127
+Air India,0,Afternoon,26,7063
+IndiGo,0,Morning,15,7869
+IndiGo,1,Night,28,5190
+IndiGo,0,Afternoon,37,6302
+IndiGo,0,Afternoon,13,6861
+Air India,0,Night,15,8038
+Air India,0,Morning,50,7006
+Air India,1,Afternoon,23,6109
+IndiGo,1,Morning,12,7917
+IndiGo,0,Afternoon,43,6743
+IndiGo,0,Morning,43,6801
+Air India,0,Evening,50,7667
+IndiGo,1,Morning,46,5466
+IndiGo,2,Evening,60,3553
+IndiGo,2,Morning,35,4478
+Air India,0,Afternoon,18,7915
+IndiGo,0,Afternoon,52,4951
+Air India,0,Evening,16,8339
+Air India,1,Afternoon,18,7013
+Air India,0,Afternoon,50,6427
+Air India,1,Night,53,4090
+Air India,1,Evening,21,7492
+IndiGo,0,Morning,44,6997
+SpiceJet,0,Night,56,3577
+Air India,0,Afternoon,48,6646
+Air India,0,Morning,1,10125
+Air India,0,Afternoon,40,6879
+IndiGo,1,Morning,11,7952
+Air India,0,Morning,51,7089
+Air India,0,Evening,5,10295
+SpiceJet,1,Morning,60,3698
+SpiceJet,1,Evening,11,7660
+Air India,0,Night,26,6466
+Air India,1,Evening,15,8224
+SpiceJet,2,Evening,49,4504
+IndiGo,1,Evening,24,6968
+SpiceJet,1,Night,45,4035
+Air India,0,Afternoon,5,8604
+IndiGo,2,Morning,28,5072
+IndiGo,0,Afternoon,55,5510
+SpiceJet,2,Afternoon,56,3282
+IndiGo,1,Morning,13,7805
+IndiGo,0,Evening,24,7464
+IndiGo,0,Morning,25,6555
+IndiGo,1,Night,34,5377
+IndiGo,1,Morning,33,5885
+Air India,0,Morning,7,9559
+IndiGo,1,Morning,46,5114
+SpiceJet,1,Morning,14,7464
+SpiceJet,0,Morning,19,6658
+IndiGo,0,Morning,51,5772
+IndiGo,0,Morning,42,6421
+Air India,1,Morning,24,6811
+IndiGo,0,Afternoon,55,5250
+IndiGo,1,Afternoon,24,6659
+SpiceJet,0,Afternoon,34,5378
+SpiceJet,1,Afternoon,15,6139
+SpiceJet,0,Morning,11,6355
+IndiGo,0,Morning,30,6947
+Air India,1,Morning,34,6663
+Air India,0,Evening,49,6637
+IndiGo,0,Night,24,6704
+Air India,2,Night,54,3982
+IndiGo,2,Afternoon,37,4529
+IndiGo,1,Afternoon,5,7278
+Air India,0,Afternoon,45,5453
+IndiGo,1,Evening,35,5620
+IndiGo,1,Evening,24,7196
+SpiceJet,0,Evening,29,5705
+SpiceJet,0,Night,19,5611
+Air India,1,Afternoon,37,5822
+SpiceJet,0,Evening,35,7250
+SpiceJet,1,Evening,27,6441
+IndiGo,2,Afternoon,18,5376
+Air India,1,Night,24,6861
+IndiGo,0,Morning,30,6610
+IndiGo,0,Night,29,6402
+SpiceJet,0,Evening,19,6627
+Air India,0,Morning,35,8028
+Air India,1,Evening,14,7980
+IndiGo,1,Morning,31,5671
+IndiGo,0,Evening,8,8574
+SpiceJet,0,Evening,29,6850
+IndiGo,1,Evening,48,5291
+IndiGo,0,Night,50,5148
+IndiGo,0,Morning,42,6089
+Air India,0,Morning,45,7321
+Air India,1,Afternoon,4,8622
+Air India,0,Morning,21,8228
+IndiGo,1,Afternoon,40,4855
+IndiGo,0,Morning,49,6103
+SpiceJet,1,Afternoon,35,5077
+Air India,0,Afternoon,52,7025
+Air India,0,Night,17,7860
+Air India,0,Morning,10,9538
+SpiceJet,0,Night,6,8604
+IndiGo,0,Afternoon,35,6311
+IndiGo,0,Afternoon,40,6049
+Air India,0,Afternoon,18,8131
+IndiGo,0,Afternoon,48,4944
+SpiceJet,2,Morning,45,4160
+Air India,0,Afternoon,22,7306
+SpiceJet,1,Morning,15,6910
+SpiceJet,2,Afternoon,45,3640
+Air India,0,Evening,41,7484
+SpiceJet,1,Afternoon,11,6797
+Air India,1,Evening,16,8442
+SpiceJet,1,Morning,30,5638
+IndiGo,0,Night,31,5493
+Air India,0,Evening,10,9814
+Air India,0,Night,57,5716
+IndiGo,0,Evening,24,6714
+IndiGo,2,Morning,23,5841
+SpiceJet,2,Afternoon,4,6589
+Air India,0,Morning,53,7011
+IndiGo,1,Evening,15,7736
+IndiGo,0,Evening,60,5837
+IndiGo,2,Morning,30,5897
+IndiGo,0,Night,53,4768
+SpiceJet,2,Morning,11,6002
+Air India,1,Evening,10,8394
+IndiGo,0,Evening,49,6239
+Air India,0,Morning,50,6765
+IndiGo,1,Evening,33,5358
+IndiGo,0,Evening,2,9366
+Air India,0,Morning,57,6472
+Air India,2,Afternoon,24,5950
+SpiceJet,1,Morning,57,4276
+Air India,0,Evening,53,7071
+Air India,0,Morning,52,6167
+SpiceJet,0,Night,42,3988
+SpiceJet,2,Night,41,3301
+Air India,0,Morning,32,8030
+SpiceJet,0,Afternoon,2,9016
+SpiceJet,0,Evening,24,7360
+SpiceJet,2,Evening,44,3917
+IndiGo,0,Afternoon,49,5268
+Air India,1,Morning,34,6936
+Air India,1,Morning,43,6456
+Air India,1,Night,2,8565
+Air India,2,Afternoon,29,5377
+SpiceJet,1,Night,31,4596
+SpiceJet,2,Afternoon,54,3491
+IndiGo,0,Night,19,6875
+Air India,1,Morning,14,7588
+Air India,0,Morning,22,8033
+IndiGo,0,Night,11,5777
+IndiGo,1,Night,34,4615
+IndiGo,2,Afternoon,39,4264
+SpiceJet,1,Afternoon,49,3641
+Air India,0,Afternoon,59,5778
+SpiceJet,0,Afternoon,5,7682
+Air India,0,Morning,15,7565
+SpiceJet,0,Night,19,6083
+IndiGo,0,Morning,15,7404
+SpiceJet,0,Evening,50,5915
+IndiGo,0,Morning,9,7754
+Air India,1,Morning,2,9421
+SpiceJet,0,Evening,52,5449
+SpiceJet,2,Afternoon,58,3242
+SpiceJet,1,Evening,14,6934
+IndiGo,0,Morning,20,7395
+IndiGo,0,Night,31,5077
+IndiGo,0,Evening,32,6355
+IndiGo,2,Night,60,2770
+Air India,0,Morning,25,8026
+Air India,0,Afternoon,1,9415
+SpiceJet,2,Afternoon,26,4976
+SpiceJet,2,Afternoon,34,4129
+Air India,0,Morning,32,7200
+SpiceJet,0,Morning,31,6281
+IndiGo,0,Afternoon,56,5151
+IndiGo,0,Morning,49,6186
+Air India,0,Afternoon,16,8829
+SpiceJet,1,Morning,22,5827
+IndiGo,2,Morning,41,5033
+Air India,0,Evening,25,8434
+Air India,1,Afternoon,26,6564
+IndiGo,0,Afternoon,11,7285
+IndiGo,1,Afternoon,16,5634
+SpiceJet,1,Evening,45,4928
+Air India,1,Afternoon,51,4818
+IndiGo,2,Evening,48,4100
+SpiceJet,0,Night,19,5597
+IndiGo,0,Afternoon,9,7217
+SpiceJet,0,Night,10,6949
+IndiGo,0,Evening,24,7774
+Air India,2,Morning,32,5880
+IndiGo,0,Afternoon,54,5014
+IndiGo,1,Evening,54,4347
+SpiceJet,0,Night,1,7720
+IndiGo,0,Afternoon,43,5862
+IndiGo,0,Morning,18,8039
+IndiGo,1,Evening,12,7194
+Air India,1,Morning,34,7318
+SpiceJet,0,Evening,3,8147
+SpiceJet,0,Afternoon,21,5708
+IndiGo,1,Evening,34,6554
+IndiGo,0,Night,17,7411
+IndiGo,2,Evening,36,5750
+Air India,0,Evening,28,8050
+SpiceJet,0,Evening,48,4725
+Air India,0,Evening,11,8204
+Air India,0,Night,4,8771
+IndiGo,0,Morning,32,6692
+SpiceJet,0,Evening,16,6947
+Air India,2,Morning,43,5802
+IndiGo,0,Night,6,7676
+IndiGo,0,Evening,35,7366
+IndiGo,0,Afternoon,60,4916
+IndiGo,0,Morning,6,9311
+IndiGo,1,Afternoon,19,6183
+Air India,0,Evening,51,6878
+Air India,1,Morning,33,7374
+IndiGo,0,Morning,11,7705
+Air India,2,Night,13,7704
+SpiceJet,0,Evening,46,6055
+SpiceJet,1,Morning,52,4818
+Air India,0,Morning,22,8451
+IndiGo,0,Night,29,6818
+SpiceJet,1,Evening,47,5457
+IndiGo,1,Evening,11,6855
+IndiGo,1,Afternoon,13,7277
+SpiceJet,0,Morning,47,5463
+Air India,1,Morning,12,8188
+Air India,1,Evening,47,5763
+Air India,1,Morning,30,7268
+Air India,0,Morning,60,5988
+IndiGo,1,Evening,2,8854
+IndiGo,1,Night,57,3658
+IndiGo,2,Evening,14,7698
+IndiGo,0,Afternoon,3,9476
+SpiceJet,0,Afternoon,44,5144
+IndiGo,1,Afternoon,32,5494
+Air India,0,Afternoon,51,5904
+SpiceJet,1,Afternoon,7,7225
+SpiceJet,0,Afternoon,5,7551
+Air India,0,Evening,35,7511
+Air India,1,Night,53,5257
+SpiceJet,0,Night,25,5372
+Air India,0,Morning,48,6860
+SpiceJet,1,Afternoon,55,3082
+SpiceJet,1,Morning,53,4925
+SpiceJet,1,Afternoon,31,5946
+IndiGo,0,Morning,42,6715
+Air India,0,Morning,32,8365
+IndiGo,2,Evening,41,4862
+Air India,0,Afternoon,35,6977
+SpiceJet,0,Night,32,4811
+Air India,0,Morning,27,7813
+Air India,0,Morning,40,7637
+IndiGo,1,Afternoon,46,4824
+SpiceJet,1,Morning,56,3765
+IndiGo,1,Morning,37,5233
+IndiGo,0,Night,7,6832
+IndiGo,0,Morning,36,6899
+IndiGo,0,Morning,19,8570
+Air India,0,Evening,2,11010
+Air India,0,Afternoon,5,8099
+IndiGo,0,Evening,36,7546
+IndiGo,0,Afternoon,57,5444
+IndiGo,1,Evening,31,5623
+IndiGo,1,Morning,27,6227
+IndiGo,0,Afternoon,6,8597
+Air India,0,Evening,41,7682
+IndiGo,1,Night,4,6531
+IndiGo,1,Afternoon,51,4827
+IndiGo,1,Evening,49,4454
+IndiGo,0,Morning,60,5394
+IndiGo,1,Morning,18,7439
+IndiGo,0,Morning,10,8278
+SpiceJet,0,Evening,18,7104
+IndiGo,0,Morning,48,6505
+Air India,0,Evening,14,9392
+Air India,0,Morning,54,7218
+IndiGo,0,Night,10,7589
+Air India,1,Evening,3,9944
+SpiceJet,0,Morning,14,7776
+SpiceJet,0,Morning,46,5802
+IndiGo,0,Morning,37,6657
+IndiGo,0,Night,22,6185
+IndiGo,0,Morning,40,5885
+Air India,0,Afternoon,39,6207
+Air India,0,Afternoon,34,6778
+IndiGo,1,Evening,31,6480
+IndiGo,2,Afternoon,7,7286
+SpiceJet,0,Afternoon,16,6608
+IndiGo,1,Night,32,5495
+Air India,1,Morning,9,8938
+Air India,2,Evening,29,6556
+IndiGo,1,Morning,8,8013
+IndiGo,1,Afternoon,48,4561
+IndiGo,2,Night,7,6779
+SpiceJet,1,Evening,6,7976
+IndiGo,0,Evening,39,6144
+IndiGo,0,Morning,14,8002
+IndiGo,0,Afternoon,22,7540
+IndiGo,0,Afternoon,19,6842
+Air India,0,Afternoon,13,8368
+IndiGo,0,Afternoon,46,5787
+Air India,1,Afternoon,42,5272
+Air India,1,Afternoon,15,7495
+SpiceJet,1,Morning,42,4450
+IndiGo,0,Afternoon,43,5370
+SpiceJet,0,Morning,33,6830
+Air India,1,Night,35,5834
+IndiGo,1,Evening,57,4949
+SpiceJet,2,Morning,28,5434
+SpiceJet,1,Evening,24,6206
+IndiGo,1,Evening,33,6269
+SpiceJet,0,Morning,51,5749
+Air India,0,Morning,43,6771
+Air India,0,Morning,5,9678
+SpiceJet,1,Morning,28,5670
+IndiGo,2,Evening,45,4312
+SpiceJet,0,Night,14,5883
+IndiGo,1,Morning,60,5503
+SpiceJet,0,Evening,49,5915
+Air India,0,Morning,51,6098
+IndiGo,0,Evening,5,8319
+IndiGo,0,Evening,35,6859
+IndiGo,2,Afternoon,32,5613
+IndiGo,0,Morning,38,6475
+IndiGo,1,Evening,52,5963
+IndiGo,1,Night,22,5717
+IndiGo,0,Morning,33,7039
+IndiGo,0,Morning,41,5777
+Air India,1,Morning,46,6675
+Air India,0,Evening,47,6966

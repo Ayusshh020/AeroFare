@@ -1,0 +1,32 @@
+{
+  "dataset_rows": 800,
+  "train_rows": 640,
+  "test_rows": 160,
+  "random_seed": 42,
+  "linear_regression": {
+    "mae": 374.79,
+    "mse": 221357.86,
+    "rmse": 470.49,
+    "r2": 0.8945
+  },
+  "dummy_baseline": {
+    "mae": 1171.41,
+    "mse": 2116582.55,
+    "rmse": 1454.85,
+    "r2": -0.0086
+  },
+  "intercept": 8665.8,
+  "coefficients": {
+    "airline_Air India": 763.98,
+    "airline_IndiGo": -144.11,
+    "airline_SpiceJet": -619.87,
+    "time_slot_Afternoon": -289.26,
+    "time_slot_Evening": 570.71,
+    "time_slot_Morning": 332.61,
+    "time_slot_Night": -614.07,
+    "stops": -677.5,
+    "days_before_departure": -61.24
+  },
+  "valid_combinations_tested": 2160,
+  "all_combinations_positive": true
+}
